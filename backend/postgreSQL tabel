@@ -1,0 +1,8 @@
+-- Run in your psql shell
+CREATE TABLE health_data (
+    id SERIAL PRIMARY KEY,
+    imei TEXT NOT NULL,
+    type TEXT,
+    value TEXT,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
